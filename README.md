@@ -1,7 +1,5 @@
 # BeatShift
 
-"BeatShift" is a game based on an audio visualizer, where the goal is to survive until the end of the music by following the rhythm. You can import your own audio files.
+BeatShift is an endless rhythm runner with a real-time audio visualizer. Import your own music, jump over obstacles that react to the bass, and survive as long as possible.
 
-img
-
-https://
+![BeatShift gameplay](img.png)
