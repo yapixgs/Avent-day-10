@@ -1,12 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <title>BeatShift</title>
 </head>
 <body>
+    <h1>BEAT<span>SHIFT</span></h1>
+    <div id="status" role="status">Choose an MP3 or WAV to start</div>
+    <input type="file" id="music" accept="audio/*">
+    <audio id="audio" loop></audio>
+    <button id="restart" hidden>Restart</button>
     <canvas id="game" width="1000" height="500"></canvas>
+    <small>SPACE / CLICK / TAP &nbsp; · &nbsp; JUMP</small>
     <script src="script.js"></script>
 </body>
 </html>

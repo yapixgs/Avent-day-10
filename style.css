@@ -2,12 +2,34 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100svh;
     margin: 0 0 0 0;
-    background-color: #050510;
+    background: radial-gradient(ellipse at top, #271650, #050510 75%);
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+    font-family: Arial, sans-serif;
 }
 
 #game {
     background-color: #0B0B20;
     border-radius: 10px;
+}
+h1 { margin: 0; font: italic 900 38px Arial; letter-spacing: 3px; }
+span { color: #00f5ff; }
+small { color: #bcb3ed; letter-spacing: 2px; }
+#status { max-width: 90vw; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+button, input::file-selector-button {
+    background: #00f5ff;
+    border: 0;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#game {
+    width: min(94vw, 1000px, 120svh);
+    background: linear-gradient(#090823, #261245);
+    box-shadow: 0 0 35px #852aff55;
+    touch-action: none;
 }
